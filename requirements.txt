@@ -1,0 +1,12 @@
+opencv-python-headless
+numpy
+pandas
+tensorflow
+langchain
+langchain-google-genai
+langchain-community
+langchain-core
+python-dotenv
+rouge-score
+tqdm
+faiss-cpu
